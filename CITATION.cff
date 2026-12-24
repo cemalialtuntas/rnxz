@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use rnxz in your work, please cite it as below."
+type: software
+title: "rnxz: lossless compression of RINEX observation files"
+version: 1.0.0
+authors:
+  - family-names: Altuntas
+    given-names: Cemali
+    orcid: "https://orcid.org/0000-0002-9660-6124"
+    affiliation: "Department of Geomatic Engineering, Yildiz Technical University, Istanbul, Türkiye"
+    email: cemali@yildiz.edu.tr
+keywords:
+  - GNSS
+  - RINEX
+  - lossless data compression
+  - Compact RINEX
