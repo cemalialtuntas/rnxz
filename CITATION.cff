@@ -3,6 +3,7 @@ message: "If you use rnxz in your work, please cite it as below."
 type: software
 title: "rnxz: lossless compression of RINEX observation files"
 version: 1.0.0
+date-released: 2026-12-24
 license: MIT
 repository-code: "https://github.com/cemalialtuntas/rnxz"
 authors:
