@@ -1,0 +1,4 @@
+# RINEX files and compressed files must keep every byte, line ends included
+examples/** -text
+*.sh text eol=lf
+Makefile text eol=lf

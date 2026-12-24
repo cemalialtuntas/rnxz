@@ -13,6 +13,8 @@ rnxz compresses GNSS observation files in RINEX 2, 3 and 4 format without any lo
 A C compiler (gcc or clang) and make are needed.
 
 ```
+git clone https://github.com/cemalialtuntas/rnxz.git
+cd rnxz
 make
 make test
 ```
@@ -70,6 +72,7 @@ The [user guide](docs/USER_GUIDE.md) covers installation on Linux, macOS and Win
 | `examples/` | RINEX files of versions 2, 2.11, 3.03, 3.04, 3.05, 4.01 and 4.02 with their compressed files |
 | `tests/run_tests.sh` | the checks behind `make test` |
 | `CITATION.cff` | how to cite rnxz |
+| `LICENSE` | MIT License |
 
 ## How it works
 
@@ -79,3 +82,7 @@ The text is converted to integers, and the layout of the lines is described by a
 
 Cemali Altuntas, Department of Geomatic Engineering, Yildiz Technical University, Istanbul, Türkiye
 cemali@yildiz.edu.tr, [ORCID 0000-0002-9660-6124](https://orcid.org/0000-0002-9660-6124)
+
+## License
+
+rnxz is released under the [MIT License](LICENSE). The RINEX files in `examples/` are observations of the International GNSS Service and the EUREF Permanent Network. Their sources and citations are given in [examples/README.md](examples/README.md).
